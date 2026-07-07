@@ -5,15 +5,15 @@
   "devDependencies": {
     "autoprefixer-stylus": "^0.13.0",
     "concurrently": "^3.1.0",
-    "react-scripts": "0.8.5",
+    "react-scripts": "5.0.1",
     "stylus": "^0.54.5"
   },
   "dependencies": {
-    "auth0-js": "^9.11.3",
+    "auth0-js": "^10.2.0",
     "history": "^4.5.1",
     "jwt-decode": "^2.2.0",
-    "react": "^15.4.2",
-    "react-dom": "^15.4.2",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
     "react-router": "^4.0.0",
     "react-router-dom": "^4.0.0"
   },
